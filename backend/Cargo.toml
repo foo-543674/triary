@@ -47,5 +47,5 @@ fake = { version = "5", features = ["chrono", "derive", "uuid"] }
 http-body-util = "0.1"
 pretty_assertions = "1"
 proptest = "1"
-rstest = "0.28"
+rstest = "0.29"
 tower = { version = "0.5", features = ["util"] }
