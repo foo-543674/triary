@@ -68,7 +68,7 @@ jobs:
 
       - name: publish to chromatic
         if: steps.token.outputs.has_token == 'true'
-        uses: chromaui/action@80379940a37537422d4419aa4c9578673b8bcd34 # v18
+        uses: chromaui/action@0a7067e5ffc663a631b14db505d8a94b26e1bf2f # v18
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
           workingDir: frontend
